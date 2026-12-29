@@ -1,0 +1,17 @@
+[package]
+name = "time_converter"
+version = "0.1.0"
+edition = "2024"
+description = "GNSS time conversion desktop application implemented in Rust + eframe"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+eframe = "0.38"
+
+[build-dependencies]
+winresource = "0.1"
+
+[package.metadata.bundle]
+name = "TimeConverter"
+identifier = "com.example.TimeConverter"
+icon = ["resources/time.icns", "resources/time.ico"]

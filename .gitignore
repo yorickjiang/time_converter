@@ -1,0 +1,12 @@
+._*
+.DS_Store
+
+.zed
+
+/bin
+/docs
+/examples
+/target
+/tests
+
+/miniprogram
